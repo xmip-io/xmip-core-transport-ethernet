@@ -28,7 +28,7 @@ net = { workspace = true, optional = true }
 # `sockaddr_ll` and this crate keeps no `unsafe`. Off by default: the socket
 # needs `CAP_NET_RAW`, which a box grants a node or does not.
 [target.'cfg(target_os = "linux")'.dependencies]
-nix = { version = "0.31", default-features = false, features = ["net"], optional = true }
+nix = { version = "0.32", default-features = false, features = ["net"], optional = true }
 
 [features]
 # The code and its declaration: the transport guide's "The declaration",
