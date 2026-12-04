@@ -3,7 +3,7 @@ name = "xmip-core-transport-ethernet"
 version.workspace = true
 edition.workspace = true
 license.workspace = true
-repository = "https://github.com/IlleNilsson/xmip-core-transport-ethernet"
+repository = "https://github.com/xmip-io/xmip-core-transport-ethernet"
 description = "Ethernet transport: raw IEEE 802.3 frames below IP under Xmip's own EtherType — one frame is one Stream up to the MTU, jumbo where the link allows; an in-process loopback link everywhere, the OS raw socket where it is permitted. A xmip-core-transport technology."
 publish.workspace = true
 
